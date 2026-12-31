@@ -15,7 +15,7 @@ Including another URLconf
     2. Add a URL to urlpatterns:  path('blog/', include('blog.urls'))
 """
 from django.contrib import admin
-from django.urls import path
+from django.urls import path, include
 from .views import health_check
 
 urlpatterns = [
@@ -23,4 +23,10 @@ urlpatterns = [
 
     # API endpoints
     path('api/health/', health_check),
+    
+    # DevPilot applications
+    path('api/accounts/', include('accounts.urls')),
+    path('api/analyzer/', include('code_analyzer.urls')),
+    path('api/tools/', include('ai_tools.urls')),
+    path('api/github/', include('github_integration.urls')),
 ]

@@ -44,6 +44,11 @@ INSTALLED_APPS = [
     
     'rest_framework',
     'corsheaders',
+    
+    'accounts',
+    'code_analyzer',
+    'ai_tools',
+    'github_integration',
 ]
 
 MIDDLEWARE = [
